@@ -1,0 +1,5 @@
+{
+  "name": "PPO AutoDrive collector v.3",
+  "description": "A sophisticated reinforcement learning environment where an AI agent learns autonomous navigation through Proximal Policy Optimization (PPO). Features a shared-brain parallel training system, curriculum learning, and a robust environment designer.",
+  "requestFramePermissions": []
+}
